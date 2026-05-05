@@ -1,1 +1,1 @@
-print('Hallo Muju 🚀')
+print('Version 2 🚀')
